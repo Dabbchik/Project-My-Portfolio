@@ -1,0 +1,29 @@
+@media screen and (min-width:755px) and (max-width:1080px) {
+   .title{
+    font-size: 48px;
+   }
+   .text{
+    padding-left: 0;
+    padding-top: 0;
+    width: 40%;
+    line-height: 32px;
+   }
+   .img__div{
+
+    padding-top:0;
+    margin-left:0;
+}
+.div__section{
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.project__box{
+    flex-wrap: wrap;
+    width: 100%;
+}
+.box{
+    width: calc(100% / 2.2);
+margin-top: 30px;
+}
+
+}

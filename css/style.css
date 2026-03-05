@@ -1,0 +1,26 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+ul{
+    list-style-type: none;
+}
+body{
+    background-color:black;
+}
+a{
+    text-decoration: none;
+}
+
+.conteiner{
+    width: 100%;
+    margin: 0 auto;
+    /* padding: 40px; */
+}
+#burger{
+    display: none;
+}
+.label__b{
+    display: none;
+}

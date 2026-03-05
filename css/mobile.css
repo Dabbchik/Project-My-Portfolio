@@ -1,0 +1,80 @@
+@media screen and (max-width: 754px) {
+  .title {
+    font-size: 38px;
+  }
+  .div__section {
+    flex-direction: column;
+    align-items: center;
+  }
+  .text {
+    padding-left: 0;
+    padding-top: 0;
+    width: 90%;
+    line-height: 32px;
+  }
+  .skills {
+    flex-direction: column;
+  }
+  .skills__box {
+    width: 100%;
+  }
+  .project__box {
+    flex-direction: column;
+    width: 100%;
+  }
+  .box {
+    width: 90%;
+  }
+  .text__div {
+    margin-left: 0;
+  }
+  .div__boxes {
+    flex-direction: column;
+  }
+  .img__div {
+    width: 100%;
+    height: 450px;
+    margin-top: 20px;
+    padding: 0;
+    margin-left: 0;
+  }
+
+  .nav__header {
+    display: none;
+  }
+  .label__b {
+    display: block;
+  }
+  .burger__close {
+    display: none;
+  }
+  #burger:checked ~ .nav__header {
+    display: flex;
+    position: relative;
+  }
+  #burger:checked ~ .nav__header .ul__header {
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 100%;
+    height: 200px;
+    width: 70%;
+    background-color: black;
+    border: 2px solid #5400f0;
+    padding: 4px;
+  }
+  #burger:checked ~ .label__b .burger__icon {
+    display: none;
+  }
+  #burger:checked ~ .label__b .burger__close {
+    display: block;
+  }
+  #burger:checked ~ .label__b {
+    top: 2%;
+    position: absolute;
+    right: 10%;
+    width: 80px;
+
+  z-index: 10;
+  }
+}
